@@ -23,7 +23,7 @@ export const SOCIAL = {
    * Formato: 'https://wa.me/55DDNUMERO' (ex.: 'https://wa.me/5567999999999').
    * Vazio = WhatsApp desligado: o botão flutuante e os links somem do site.
    */
-  whatsapp: '' as string,
+  whatsapp: 'https://wa.me/5567981489846' as string,
 } as const;
 
 /** Handles públicos — usados como rótulo secundário nos canais de contato. */

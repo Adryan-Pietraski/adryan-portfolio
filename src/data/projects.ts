@@ -66,7 +66,8 @@ export const SYSTEMS: Project[] = [
     // Cadastral — contados nos configs de requerimentos do próprio projeto.
     metric: { value: '48', labelKey: 'central_solicitacoes_metric' },
     stack: ['React', 'React Router', 'Styled Components', 'Axios', 'JWT'],
-    // Print recortado em 16:9, sem CPF, nome e avatar — o original fica fora de /public.
+    // Print em 16:9 (fundo branco estendido embaixo). O nome fica; o CPF foi
+    // trocado por um fictício — o original fica fora de /public.
     image: '/images/projects/central-solicitacoes/dashboard.png',
     links: [{ label: 'link_live', href: 'https://centraldesolicitacoes.oabms.org.br' }],
     hasCaseStudy: false,

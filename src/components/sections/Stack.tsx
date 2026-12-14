@@ -53,8 +53,8 @@ const LAYERS: Layer[] = [
       'tailwindcss',
     ],
   },
-  { id: 'mobile', tools: ['flutter', 'dart', 'kotlin'] },
-  { id: 'api', tools: ['nodedotjs', 'express', 'python', 'jsonwebtokens', 'zod'] },
+  { id: 'mobile', tools: ['flutter', 'dart', 'firebase'] },
+  { id: 'api', tools: ['nodedotjs', 'express', 'jsonwebtokens', 'zod', 'whatsapp', 'jest'] },
   { id: 'data', tools: ['sqlserver', 'postgresql'] },
   { id: 'deploy', tools: ['ubuntu', 'pm2', 'docker', 'git', 'github'], edge: true },
 ];
